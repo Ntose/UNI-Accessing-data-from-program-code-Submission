@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dionis</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font:13px system-ui,sans-serif;background:#f5f5f5;color:#222;padding:12px}
+  h1{font-size:1.1rem;margin-bottom:8px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+  .card{background:#fff;border:1px solid #ddd;border-radius:6px;padding:10px;margin-bottom:10px;flex:1;min-width:220px}
+  .card h2{font-size:.76rem;text-transform:uppercase;color:#888;margin-bottom:6px;font-weight:600}
+  .stat{display:inline-block;margin:1px 10px 1px 0;font-size:.76rem}
+  .stat b{font-size:1rem}
+  button{font:13px system-ui,sans-serif;padding:5px 9px;border:1px solid #ccc;border-radius:4px;background:#fff;cursor:pointer;white-space:nowrap}
+  button:hover{background:#eee}
+  button.accent{background:#2563eb;color:#fff;border-color:#2563eb}
+  button.accent:hover{background:#1d4ed8}
+  button.danger{background:#dc2626;color:#fff;border-color:#dc2626}
+  button.danger:hover{background:#b91c1c}
+  #log{background:#1e293b;color:#e2e8f0;font:11px Consolas,monospace;padding:8px;border-radius:4px;max-height:150px;overflow-y:auto;white-space:pre-wrap;word-break:break-all}
+  .result{font-size:.76rem;margin-top:4px;padding:5px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:4px}
+  table{width:100%;border-collapse:collapse;font-size:.74rem}
+  th,td{padding:4px 6px;text-align:left;border-bottom:1px solid #eee}
+  th{cursor:pointer;color:#555;font-weight:600;white-space:nowrap;user-select:none;font-size:.7rem}
+  th:hover{color:#000}
+  th .arrow{font-size:.6rem;margin-left:1px}
+  tr:hover{background:#f8fafc}
+  .search-box input{padding:4px 7px;border:1px solid #ccc;border-radius:4px;font-size:.76rem;width:160px}
+  .pagination{display:flex;gap:3px;justify-content:center;margin-top:4px;flex-wrap:wrap}
+  .pagination button{padding:2px 7px;font-size:.7rem}
+  .pagination button.active{background:#2563eb;color:#fff;border-color:#2563eb}
+  .muted{color:#888;font-size:.7rem}
+  .has-audio{background:#dcfce7;border-radius:3px;padding:1px 4px;font-size:.66rem;color:#166534}
+  .step-dot{display:none}
+  .step-dot.pending{background:#fef3c7;color:#92400e;border:1px solid #fde68a}
+  .step-dot.done{background:#dcfce7;color:#166534;border:1px solid #bbf7d0}
+  .step-dot.running{background:#dbeafe;color:#1e40af;border:1px solid #bfdbfe;animation:pulse 1s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.6}}
+  .flex{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .tabs{display:flex;gap:4px;margin-bottom:4px}
+  .tabs button{font-size:.72rem;padding:3px 8px;border-radius:4px 4px 0 0;border-bottom:none;background:#eee}
+  .tabs button.active{background:#fff;font-weight:600}
+  .tab-content{display:none}
+  .tab-content.show{display:block}
+  input[type=file]{font-size:.76rem;max-width:170px}
+</style>
+</head>
+<body>
+
+<h1>Dionis Pipeline</h1>
+
+<div class="row">
+  <div class="card">
+    <h2>Status</h2>
+    <div id="stats"></div>
+  </div>
+  <div class="card" style="flex:1.2">
+    <h2>Run</h2>
+    <div class="flex" style="margin-bottom:4px">
+      <button onclick="runStep('scrape')">Scrape</button>
+      <button onclick="runStep('publish')">Publish</button>
+      <button onclick="runStep('kafka')">Kafka</button>
+      <button onclick="runStep('audio')">Audio</button>
+      <button onclick="runStep('report')">Report</button>
+      <button class="accent" onclick="runStep('full')">Run All</button>
+    </div>
+    <div id="log">Ready</div>
+  </div>
+  <div class="card" style="flex:1.2">
+    <h2>Upload Audio</h2>
+    <div class="flex">
+      <input type="file" id="audioFile" accept=".wav,.mp3,.flac,.ogg,.m4a">
+      Lat <input id="lat" value="46.05" style="width:55px">
+      Lng <input id="lng" value="14.50" style="width:55px">
+      <button class="accent" onclick="uploadAudio()">Go</button>
+      <button class="danger" onclick="resetAll()">Reset</button>
+    </div>
+    <div id="uploadResult"></div>
+  </div>
+</div>
+
+<div class="tabs">
+  <button class="active" onclick="switchTab('species')">Species</button>
+  <button onclick="switchTab('observations')">Observations</button>
+  <button onclick="switchTab('audiofiles')">Audio Files</button>
+  <button onclick="switchTab('report')">Report</button>
+</div>
+
+<div id="tab-species" class="tab-content show">
+  <div class="card">
+    <div class="flex" style="margin-bottom:4px;justify-content:space-between">
+      <input id="search" placeholder="Search..." style="padding:4px 7px;border:1px solid #ccc;border-radius:4px;font-size:.76rem;width:180px" oninput="speciesPage=1;loadSpecies()">
+      <span class="muted" id="speciesTotal"></span>
+    </div>
+    <div style="overflow-x:auto">
+      <table><thead><tr>
+        <th onclick="sortBy('scientific_name')">Scientific Name<span class="arrow" id="ar_scientific_name"></span></th>
+        <th onclick="sortBy('common_name')">Common Name<span class="arrow" id="ar_common_name"></span></th>
+        <th>Taxonomy ID</th>
+        <th onclick="sortBy('family')">Family<span class="arrow" id="ar_family"></span></th>
+        <th onclick="sortBy('order')">Order<span class="arrow" id="ar_order"></span></th>
+        <th onclick="sortBy('class')">Class<span class="arrow" id="ar_class"></span></th>
+        <th onclick="sortBy('conservation_status')">Status<span class="arrow" id="ar_conservation_status"></span></th>
+      </tr></thead>
+      <tbody id="species-table"></tbody></table>
+    </div>
+    <div class="pagination" id="pagination"></div>
+  </div>
+</div>
+
+<div id="tab-observations" class="tab-content">
+  <div class="card">
+    <div class="flex" style="margin-bottom:4px;justify-content:space-between">
+      <input id="obsSearch" placeholder="Search observations..." style="padding:4px 7px;border:1px solid #ccc;border-radius:4px;font-size:.76rem;width:180px" oninput="loadObservations()">
+    </div>
+    <div style="overflow-x:auto;max-height:300px;overflow-y:auto">
+      <table><thead id="obs-head"><tr><th>Taxonomy ID</th><th>Lat</th><th>Lng</th><th>Observed At</th><th>Observer</th><th>Habitat</th><th>Migration</th></tr></thead>
+      <tbody id="obs-table"></tbody></table>
+    </div>
+  </div>
+</div>
+
+<div id="tab-audiofiles" class="tab-content">
+  <div class="card">
+    <div style="overflow-x:auto;max-height:300px;overflow-y:auto">
+      <table><thead><tr><th>Filename</th><th>Uploaded</th><th>Classified As</th><th>Confidence</th></tr></thead>
+      <tbody id="audio-table"></tbody></table>
+    </div>
+  </div>
+</div>
+
+<div id="tab-report" class="tab-content">
+  <div class="card">
+    <div class="flex" style="margin-bottom:4px">
+      <input id="reportFilter" placeholder="Fuzzy filter..." style="padding:4px 7px;border:1px solid #ccc;border-radius:4px;font-size:.76rem;width:180px" oninput="loadReport()">
+      <button class="accent" onclick="generateReport()">Generate</button>
+    </div>
+    <div style="overflow-x:auto;max-height:300px;overflow-y:auto">
+      <table><thead id="report-head"><tr><th>Species Name</th><th>Sightings</th><th>Avg Confidence</th><th>Max Confidence</th></tr></thead>
+      <tbody id="report-table"></tbody></table>
+    </div>
+  </div>
+</div>
+
+<script>
+var speciesPage=1,sortCol='scientific_name',sortDir=1,eventSource=null;
+
+function loadStatus(){
+  fetch('/api/status').then(function(r){return r.json();}).then(function(d){
+    if(d.error){document.getElementById('stats').innerHTML='<span class="muted">'+d.error+'</span>';return;}
+    var h='';
+    var svcs=Object.entries(d.services||{});
+    for(var i=0;i<svcs.length;i++){
+      var s=svcs[i][1].status||'down';
+      h+='<span class="stat">'+svcs[i][0]+' <b style="color:'+(s==='up'?'#16a34a':'#dc2626')+'">'+(s==='up'?'UP':'DN')+'</b></span>';
+    }
+    h+='<br>';
+    var cols=Object.entries(d.collections||{});
+    for(var i=0;i<cols.length;i++){
+      var v=cols[i][1]!=null?cols[i][1]:0;
+      h+='<span class="stat">'+cols[i][0].replace(/_/g,' ')+' <b>'+v.toLocaleString()+'</b></span>';
+    }
+    document.getElementById('stats').innerHTML=h||'<span class="muted">No data</span>';
+  }).catch(function(e){document.getElementById('stats').innerHTML='<span class="muted">Service unavailable</span>';});
+}
+
+function loadSpecies(){
+  var search=document.getElementById('search').value;
+  document.getElementById('species-table').innerHTML='<tr><td colspan="8" class="muted">Loading...</td></tr>';
+  fetch('/api/species?page='+speciesPage+'&per_page=30&search='+encodeURIComponent(search)+'&sort='+sortCol+'&dir='+sortDir)
+    .then(function(r){return r.json();}).then(function(d){
+      document.getElementById('speciesTotal').textContent='('+d.total.toLocaleString()+' total)';
+      var rows='';
+      for(var i=0;i<d.species.length;i++){
+        var s=d.species[i];
+        var tid=esc(s.taxonomy_id||'');
+        rows+='<tr onclick="viewObservations(\''+tid+'\',\''+esc(s.scientific_name||s.common_name||'')+'\')" style="cursor:pointer" title="Click to see observations">'
+          +'<td><em>'+esc(s.scientific_name)+'</em></td><td>'+esc(s.common_name||'-')+'</td>'
+          +'<td style="font-size:.66rem;color:#888">'+tid+'</td><td>'+esc(s.family||'-')+'</td>'
+          +'<td>'+esc(s.order||'-')+'</td><td>'+esc(s.class||'-')+'</td>'
+          +'<td>'+esc(s.conservation_status||'-')+'</td></tr>';
+      }
+      document.getElementById('species-table').innerHTML=rows||'<tr><td colspan="7" class="muted">No species found</td></tr>';
+      var pages=Math.ceil(d.total/d.per_page);
+      var btns='';
+      for(var i=1;i<=Math.min(pages,15);i++)btns+='<button class="'+(i===speciesPage?'active':'')+'" onclick="speciesPage='+i+';loadSpecies()">'+i+'</button>';
+      document.getElementById('pagination').innerHTML=btns;updateArrows();
+    });
+}
+
+function loadObservations(){
+  var search=document.getElementById('obsSearch')?document.getElementById('obsSearch').value:'';
+  var url='/api/observations?';
+  if(search)url+='search='+encodeURIComponent(search);
+  fetch(url).then(function(r){return r.json();}).then(function(d){
+    if(d.error||!d.observations.length){
+      var msg='No observations'+(search?' matching "'+esc(search)+'"':'')+' yet';
+      var clearBtn=search?'<br><button onclick="document.getElementById(\'obsSearch\').value=\'\';loadObservations()">Show all</button>':'';
+      document.getElementById('obs-table').innerHTML='<tr><td colspan="7" class="muted">'+msg+'.'+clearBtn+'</td></tr>';
+      return;
+    }
+    var bioFields=d.bio_fields||[];
+    // Build header
+    var head='<tr><th>Taxonomy ID</th><th>Lat</th><th>Lng</th><th>Observed At</th><th>Observer</th><th>Habitat</th><th>Migration</th>';
+    for(var i=0;i<bioFields.length;i++)head+='<th>'+esc(bioFields[i])+'</th>';
+    head+='</tr>';
+    if(search){
+      head+='<tr><td colspan="'+(7+bioFields.length)+'" class="muted" style="text-align:center">Filtered: "'+esc(search)+'"'
+        +' <button onclick="document.getElementById(\'obsSearch\').value=\'\';loadObservations()" style="font-size:.66rem">Show all</button></td></tr>';
+    }
+    document.querySelector('#tab-observations thead').innerHTML=head;
+    var rows='';
+    for(var i=0;i<d.observations.length;i++){
+      var o=d.observations[i];
+      var tid=esc(o.taxonomy_id);
+      rows+='<tr onclick="viewSpecies(\''+tid+'\')" style="cursor:pointer" title="Click to see species">'
+        +'<td>'+tid+'</td><td>'+esc(o.latitude)+'</td><td>'+esc(o.longitude)+'</td>'
+        +'<td>'+esc(o.observed_at)+'</td><td>'+esc(o.observer_id)+'</td>'
+        +'<td>'+esc(o.habitat)+'</td><td>'+esc(o.migration_status)+'</td>';
+      for(var j=0;j<bioFields.length;j++)rows+='<td>'+esc(o[bioFields[j]])+'</td>';
+      rows+='</tr>';
+    }
+    document.getElementById('obs-table').innerHTML=rows;
+  });
+}
+
+function loadAudioFiles(){
+  fetch('/api/audio-classifications').then(function(r){return r.json();}).then(function(d){
+    if(d.error||!d.audio.length){document.getElementById('audio-table').innerHTML='<tr><td colspan="4" class="muted">No audio files processed yet</td></tr>';return;}
+    var rows='';
+    for(var i=0;i<d.audio.length;i++){
+      var a=d.audio[i];
+      var cls='';
+      if(a.classifications&&a.classifications.length){
+        for(var j=0;j<a.classifications.length;j++){
+          cls+='<span class="has-audio">'+esc(a.classifications[j].name)+'</span> '+a.classifications[j].confidence+'% ';
+        }
+      }else{cls='<span class="muted">pending</span>';}
+      rows+='<tr><td>'+esc(a.filename)+'</td><td style="font-size:.66rem">'+esc(a.uploaded_at||'-')+'</td><td>'+cls+'</td><td>'+esc(a.bucket||'bird-audio')+'</td></tr>';
+    }
+    document.getElementById('audio-table').innerHTML=rows;
+  });
+}
+
+function loadReport(){
+  var filter=document.getElementById('reportFilter').value;
+  fetch('/api/report?filter='+encodeURIComponent(filter))
+    .then(function(r){return r.json();}).then(function(d){
+      if(d.error||!d.rows.length){document.getElementById('report-table').innerHTML='<tr><td colspan="4" class="muted">No report data. Click Generate to create one.</td></tr>';return;}
+      var rows='';
+      for(var i=0;i<d.rows.length;i++){
+        var r=d.rows[i];
+        rows+='<tr><td><b>'+esc(r.species_name)+'</b></td><td>'+r.sightings+'</td><td>'+(r.avg_confidence||'-')+'%</td><td>'+(r.max_confidence||'-')+'%</td></tr>';
+      }
+      document.getElementById('report-table').innerHTML=rows;
+    });
+}
+
+function generateReport(){
+  var log=document.getElementById('log');
+  log.textContent='Generating report...\n';
+  var filter=document.getElementById('reportFilter').value;
+  var step=filter?'report --filter '+filter:'report';
+  if(eventSource){eventSource.close();eventSource=null;}
+  eventSource=new EventSource('/api/run-stream/report'+(filter?'?filter='+encodeURIComponent(filter):''));
+  eventSource.addEventListener('done',function(e){
+    eventSource.close();eventSource=null;
+    loadStatus();loadReport();
+  });
+  eventSource.onmessage=function(e){
+    log.textContent+=e.data+'\n';log.scrollTop=log.scrollHeight;
+  };
+  eventSource.onerror=function(){
+    if(eventSource&&eventSource.readyState===EventSource.CLOSED){
+      eventSource.close();eventSource=null;
+    }
+    eventSource=null;
+  };
+}
+
+function esc(s){if(!s)return'';s=String(s);return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+function sortBy(col){
+  if(sortCol===col)sortDir=-sortDir;else{sortCol=col;sortDir=1;}
+  speciesPage=1;loadSpecies();
+}
+
+function updateArrows(){
+  var cols=['scientific_name','common_name','family','order','class','conservation_status'];
+  for(var i=0;i<cols.length;i++){
+    var el=document.getElementById('ar_'+cols[i]);
+    if(el)el.textContent=cols[i]===sortCol?(sortDir===1?'\u25B2':'\u25BC'):'';
+  }
+}
+
+function runStep(step){
+  if(eventSource){eventSource.close();eventSource=null;}
+  var log=document.getElementById('log');
+  log.textContent='';
+  eventSource=new EventSource('/api/run-stream/'+step);
+  eventSource.addEventListener('done',function(e){
+    log.textContent+=e.data ? '\n--- Done ---\n' : '';
+    eventSource.close();eventSource=null;
+    loadStatus();loadSpecies();loadObservations();loadAudioFiles();loadReport();
+  });
+  eventSource.onmessage=function(e){
+    log.textContent+=e.data+'\n';log.scrollTop=log.scrollHeight;
+  };
+  eventSource.onerror=function(){
+    if(eventSource&&eventSource.readyState===EventSource.CLOSED){
+      eventSource.close();eventSource=null;
+    }
+    eventSource=null;
+  };
+}
+
+function uploadAudio(){
+  var file=document.getElementById('audioFile').files[0];
+  if(!file){alert('Select an audio file');return;}
+  var form=new FormData();
+  form.append('audio',file);
+  form.append('lat',document.getElementById('lat').value);
+  form.append('lng',document.getElementById('lng').value);
+  var rdiv=document.getElementById('uploadResult');
+  rdiv.innerHTML='Uploading...';
+  fetch('/api/upload',{method:'POST',body:form})
+    .then(function(r){return r.json();}).then(function(d){
+      if(d.error){rdiv.innerHTML='<span style="color:#dc2626">'+d.error+'</span>';return;}
+      var h='<div class="result"><b>'+esc(d.filename)+'</b><br>';
+      if(d.classifications.length){for(var i=0;i<d.classifications.length;i++)h+='<span>'+esc(d.classifications[i].name)+' '+d.classifications[i].confidence+'%</span><br>';}
+      else{h+='<span class="muted">No results</span>';}
+      h+='</div>';rdiv.innerHTML=h;loadStatus();loadAudioFiles();loadSpecies();
+    }).catch(function(e){rdiv.innerHTML='<span style="color:#dc2626">'+e+'</span>';});
+}
+
+function resetAll(){
+  if(!confirm('Delete all data and reset pipeline?'))return;
+  var log=document.getElementById('log');
+  log.textContent='Resetting...\n';
+  fetch('/api/reset',{method:'POST'}).then(function(r){return r.json();})
+    .then(function(d){
+      if(d.error){log.textContent+='ERROR: '+d.error;return;}
+      log.textContent='Reset complete.\n'+d.note;
+      loadStatus();loadSpecies();loadObservations();loadAudioFiles();loadReport();
+    }).catch(function(e){log.textContent+='\nERROR: '+e;});
+}
+
+function viewObservations(tid,name){
+  // Switch to Observations tab and put taxonomy_id into the search bar
+  document.getElementById('obsSearch').value=tid;
+  switchTab('observations');
+  loadObservations();
+  // Flash a notice
+  var log=document.getElementById('log');
+  log.textContent='Showing observations for: '+name+' ('+tid+')';
+}
+
+function viewSpecies(tid){
+  // Switch to Species tab and search by taxonomy_id
+  document.getElementById('search').value=tid;
+  speciesPage=1;
+  switchTab('species');
+  loadSpecies();
+}
+
+function switchTab(tab){
+  var tabs=['species','observations','audiofiles','report'];
+  for(var i=0;i<tabs.length;i++){
+    document.getElementById('tab-'+tabs[i]).classList.remove('show');
+  }
+  document.getElementById('tab-'+tab).classList.add('show');
+  // Highlight the correct tab button
+  var btns=document.querySelectorAll('.tabs button');
+  var tabMap={'species':0,'observations':1,'audiofiles':2,'report':3};
+  for(var i=0;i<btns.length;i++)btns[i].classList.remove('active');
+  if(tabMap[tab]!==undefined)btns[tabMap[tab]].classList.add('active');
+  if(tab==='observations'&&typeof loadObservations==='function')loadObservations();
+  if(tab==='audiofiles')loadAudioFiles();
+  if(tab==='report')loadReport();
+}
+
+loadStatus();loadSpecies();setInterval(loadStatus,10000);
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Dionis/Dionis.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="b7e5d3f1-2a4c-4d8e-9f01-6c8a3b5d7e9f" />
+  <Project Path="ORM.Tests/ORM.Tests.csproj" />
+  <Project Path="ORM/Apolon.csproj" />
+  <Project Path="OrmDemo/OrmDemo.csproj" />
+  <Project Path="TestRunner/TestRunner.csproj" />
+</Solution>

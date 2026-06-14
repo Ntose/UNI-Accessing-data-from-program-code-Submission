@@ -1,0 +1,57 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B7E5D3F1-2A4C-4D8E-9F01-6C8A3B5D7E9F}</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>scripts\main.py</StartupFile>
+    <SearchPath>scripts</SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputType>Exe</OutputType>
+    <InterpreterId>Global|Python|3.12</InterpreterId>
+    <LaunchProvider>Standard Python launcher</LaunchProvider>
+    <EnableNativeCodeDebugging>false</EnableNativeCodeDebugging>
+    <Name>Dionis</Name>
+    <RootNamespace>Dionis</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VirtualEnvironment>env</VirtualEnvironment>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="scripts\__init__.py" />
+    <Compile Include="scripts\utils.py" />
+    <Compile Include="scripts\scrape_species.py" />
+    <Compile Include="scripts\consume_kafka.py" />
+    <Compile Include="scripts\process_audio.py" />
+    <Compile Include="scripts\generate_report.py" />
+    <Compile Include="scripts\main.py" />
+    <Compile Include="scripts\visualize.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="config.yaml" />
+    <Content Include="docker-compose.yml" />
+    <Content Include="output\.gitkeep" />
+    <Content Include="pyproject.toml" />
+    <Content Include="requirements.txt" />
+    <Content Include="Snakefile" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="data\" />
+    <Folder Include="data\audio\" />
+    <Folder Include="output\" />
+    <Folder Include="output\reports\" />
+    <Folder Include="logs\" />
+    <Folder Include="scripts\" />
+  </ItemGroup>
+  <ItemGroup>
+    <InterpreterReference Include="Global|Python|3.12" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>

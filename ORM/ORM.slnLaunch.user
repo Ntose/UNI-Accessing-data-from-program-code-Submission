@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "Start with tests",
+    "Projects": [
+      {
+        "Path": "ORM\\Apolon.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ORM.Tests\\ORM.Tests.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TestRunner\\TestRunner.csproj",
+        "Action": "Start"
+      }
+    ]
+  },
+  {
+    "Name": "Start Console App",
+    "Projects": [
+      {
+        "Path": "ORM\\Apolon.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OrmDemo\\OrmDemo.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1302 @@
+2026-06-12 18:03:53 | INFO     | main | Launching Snakemake: snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1
+2026-06-12 18:05:09 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1
+2026-06-12 18:05:14 | ERROR    | main | Pipeline exited with code 1.
+2026-06-12 18:05:52 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1
+2026-06-12 18:05:56 | INFO     | scrape_species | Fetching species list from https://aves.regoch.net/api/species ...
+2026-06-12 18:05:57 | ERROR    | main | Pipeline exited with code 1.
+2026-06-12 18:07:07 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1
+2026-06-12 18:07:11 | INFO     | scrape_species | Fetching species list from https://aves.regoch.net/api/species ...
+2026-06-12 18:07:11 | ERROR    | scrape_species | Failed to retrieve species list. Aborting.
+2026-06-12 18:07:17 | ERROR    | main | Pipeline exited with code 1.
+2026-06-12 18:07:45 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1
+2026-06-12 18:07:49 | INFO     | scrape_species | Fetching species list from https://aves.regoch.net/api/species ...
+2026-06-12 18:07:49 | ERROR    | scrape_species | Failed to retrieve species list. Aborting.
+2026-06-12 18:07:55 | ERROR    | main | Pipeline exited with code 1.
+2026-06-12 18:09:52 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1
+2026-06-12 18:09:55 | INFO     | scrape_species | Fetching species list from https://aves.regoch.net/api/species ...
+2026-06-12 18:09:56 | ERROR    | scrape_species | Failed to retrieve species list. Aborting.
+2026-06-12 18:09:56 | INFO     | main | Pipeline finished successfully.
+2026-06-12 18:10:25 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1
+2026-06-12 18:10:28 | INFO     | main | Pipeline finished successfully.
+2026-06-12 18:11:03 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 --forceall
+2026-06-12 18:11:06 | INFO     | scrape_species | Fetching species list from https://aves.regoch.net/api/species ...
+2026-06-12 18:11:07 | ERROR    | scrape_species | Failed to retrieve species list. Aborting.
+2026-06-12 18:11:07 | INFO     | main | Pipeline finished successfully.
+2026-06-12 18:13:25 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 all
+2026-06-12 18:13:29 | INFO     | scrape_species | Fetching species list from https://aves.regoch.net/api/species ...
+2026-06-12 18:13:29 | ERROR    | scrape_species | Failed to retrieve species list. Aborting.
+2026-06-12 18:13:31 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 18:13:31 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 18:13:31 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 18:22:33 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 18:22:34 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 18:23:24 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 18:24:15 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 18:25:06 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 18:25:56 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 18:26:47 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 18:27:38 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 18:28:28 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 18:29:19 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 18:30:10 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 18:31:00 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 18:31:01 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 18:54:20 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 18:54:21 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 18:55:11 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 18:56:01 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 18:56:51 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 18:57:42 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 18:58:32 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 18:59:22 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 19:00:13 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 19:01:03 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 19:01:53 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 19:02:43 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 19:02:44 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 19:11:36 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 all
+2026-06-12 19:11:38 | ERROR    | main | Pipeline exited with code 1.
+2026-06-12 19:12:02 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 all
+2026-06-12 19:12:03 | ERROR    | main | Pipeline exited with code 1.
+2026-06-12 19:12:13 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 all
+2026-06-12 19:12:16 | INFO     | scrape_species | Collection 'bird_species' already contains 1000 documents. Skipping (use --force to re-scrape).
+2026-06-12 19:12:17 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 19:12:17 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 19:12:17 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 19:12:17 | ERROR    | consume_kafka | Kafka error: KafkaError{code=UNKNOWN_TOPIC_OR_PART,val=3,str="Subscribed topic not available: bird-observations: Broker: Unknown topic or partition"}
+2026-06-12 19:17:51 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 all
+2026-06-12 19:17:53 | WARNING  | process_audio | No latitude/longitude provided — audio files will be stored without a location. Use --lat/--lng or set defaults in config.
+2026-06-12 19:17:53 | INFO     | process_audio | Found 0 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 19:17:53 | INFO     | process_audio | ============================================================
+2026-06-12 19:17:53 | INFO     | process_audio | Processing complete: 0 scanned, 0 uploaded, 0 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 19:17:54 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 19:17:54 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 19:17:54 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 19:22:37 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 all
+2026-06-12 19:22:39 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 19:22:39 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 19:22:39 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 19:23:09 | INFO     | consume_kafka | No messages received for 30.7 s — assuming end of stream.
+2026-06-12 19:23:09 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 19:23:09 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-12 19:23:10 | WARNING  | process_audio | No latitude/longitude provided — audio files will be stored without a location. Use --lat/--lng or set defaults in config.
+2026-06-12 19:23:11 | INFO     | process_audio | Found 0 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 19:23:11 | INFO     | process_audio | ============================================================
+2026-06-12 19:23:11 | INFO     | process_audio | Processing complete: 0 scanned, 0 uploaded, 0 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 19:23:15 | INFO     | main | Pipeline finished successfully.
+2026-06-12 19:30:34 | INFO     | download_audio | Searching Xeno-canto for Parus major (Great Tit) …
+2026-06-12 19:30:35 | ERROR    | download_audio | Xeno-canto API error for Parus major: 404 Client Error: Not Found for url: https://xeno-canto.org/api/2/recordings?query=Parus+major&len=0-30&q=A
+2026-06-12 19:30:35 | INFO     | download_audio | Searching Xeno-canto for Erithacus rubecula (European Robin) …
+2026-06-12 19:30:35 | ERROR    | download_audio | Xeno-canto API error for Erithacus rubecula: 404 Client Error: Not Found for url: https://xeno-canto.org/api/2/recordings?query=Erithacus+rubecula&len=0-30&q=A
+2026-06-12 19:30:35 | INFO     | download_audio | Searching Xeno-canto for Turdus merula (Common Blackbird) …
+2026-06-12 19:30:36 | ERROR    | download_audio | Xeno-canto API error for Turdus merula: 404 Client Error: Not Found for url: https://xeno-canto.org/api/2/recordings?query=Turdus+merula&len=0-30&q=A
+2026-06-12 19:30:36 | INFO     | download_audio | Searching Xeno-canto for Strix aluco (Tawny Owl) …
+2026-06-12 19:30:36 | ERROR    | download_audio | Xeno-canto API error for Strix aluco: 404 Client Error: Not Found for url: https://xeno-canto.org/api/2/recordings?query=Strix+aluco&len=0-30&q=A
+2026-06-12 19:30:36 | INFO     | download_audio | Searching Xeno-canto for Cuculus canorus (Common Cuckoo) …
+2026-06-12 19:30:37 | ERROR    | download_audio | Xeno-canto API error for Cuculus canorus: 404 Client Error: Not Found for url: https://xeno-canto.org/api/2/recordings?query=Cuculus+canorus&len=0-30&q=A
+2026-06-12 19:30:37 | INFO     | download_audio | Done. 0/5 recordings downloaded to C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio
+2026-06-12 19:30:37 | INFO     | download_audio | Tip: Set geo coordinates in config.yaml → audio.default_latitude / audio.default_longitude for the audio files.
+2026-06-12 19:30:37 | INFO     | download_audio |      Or pass them at runtime: py scripts/process_audio.py --lat 46.05 --lng 14.50
+2026-06-12 19:37:25 | INFO     | process_audio | Found 5 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 19:37:25 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:37:25 | INFO     | process_audio | [1/5] Processing: Acryllium_vulturinum.wav
+2026-06-12 19:37:25 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/897ad27e31c7_Acryllium_vulturinum.wav  (ETag: 88b13d1711f1b646)
+2026-06-12 19:37:25 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:37:26 | WARNING  | process_audio | Failed to store request log: Parameter validation failed:
+Unknown parameter in input: "Length", must be one of: ACL, Body, Bucket, CacheControl, ContentDisposition, ContentEncoding, ContentLanguage, ContentLength, ContentMD5, ContentType, ChecksumAlgorithm, ChecksumCRC32, ChecksumCRC32C, ChecksumCRC64NVME, ChecksumSHA1, ChecksumSHA256, ChecksumSHA512, ChecksumMD5, ChecksumXXHASH64, ChecksumXXHASH3, ChecksumXXHASH128, Expires, IfMatch, IfNoneMatch, GrantFullControl, GrantRead, GrantReadACP, GrantWriteACP, Key, WriteOffsetBytes, Metadata, ServerSideEncryption, StorageClass, WebsiteRedirectLocation, SSECustomerAlgorithm, SSECustomerKey, SSECustomerKeyMD5, SSEKMSKeyId, SSEKMSEncryptionContext, BucketKeyEnabled, RequestPayer, Tagging, ObjectLockMode, ObjectLockRetainUntilDate, ObjectLockLegalHoldStatus, ExpectedBucketOwner
+2026-06-12 19:37:26 | INFO     | process_audio | File Acryllium_vulturinum.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-12 19:37:26 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:37:26 | INFO     | process_audio | [2/5] Processing: Agelastes_niger.wav
+2026-06-12 19:37:26 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/42d0c9dd4102_Agelastes_niger.wav  (ETag: 1c5b18630dcf385e)
+2026-06-12 19:37:26 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:37:26 | WARNING  | process_audio | Failed to store request log: Parameter validation failed:
+Unknown parameter in input: "Length", must be one of: ACL, Body, Bucket, CacheControl, ContentDisposition, ContentEncoding, ContentLanguage, ContentLength, ContentMD5, ContentType, ChecksumAlgorithm, ChecksumCRC32, ChecksumCRC32C, ChecksumCRC64NVME, ChecksumSHA1, ChecksumSHA256, ChecksumSHA512, ChecksumMD5, ChecksumXXHASH64, ChecksumXXHASH3, ChecksumXXHASH128, Expires, IfMatch, IfNoneMatch, GrantFullControl, GrantRead, GrantReadACP, GrantWriteACP, Key, WriteOffsetBytes, Metadata, ServerSideEncryption, StorageClass, WebsiteRedirectLocation, SSECustomerAlgorithm, SSECustomerKey, SSECustomerKeyMD5, SSEKMSKeyId, SSEKMSEncryptionContext, BucketKeyEnabled, RequestPayer, Tagging, ObjectLockMode, ObjectLockRetainUntilDate, ObjectLockLegalHoldStatus, ExpectedBucketOwner
+2026-06-12 19:37:26 | INFO     | process_audio | File Agelastes_niger.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-12 19:37:26 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:37:26 | INFO     | process_audio | [3/5] Processing: Guttera_pucherani.wav
+2026-06-12 19:37:27 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/2420ef07995f_Guttera_pucherani.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-12 19:37:27 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:37:27 | WARNING  | process_audio | Failed to store request log: Parameter validation failed:
+Unknown parameter in input: "Length", must be one of: ACL, Body, Bucket, CacheControl, ContentDisposition, ContentEncoding, ContentLanguage, ContentLength, ContentMD5, ContentType, ChecksumAlgorithm, ChecksumCRC32, ChecksumCRC32C, ChecksumCRC64NVME, ChecksumSHA1, ChecksumSHA256, ChecksumSHA512, ChecksumMD5, ChecksumXXHASH64, ChecksumXXHASH3, ChecksumXXHASH128, Expires, IfMatch, IfNoneMatch, GrantFullControl, GrantRead, GrantReadACP, GrantWriteACP, Key, WriteOffsetBytes, Metadata, ServerSideEncryption, StorageClass, WebsiteRedirectLocation, SSECustomerAlgorithm, SSECustomerKey, SSECustomerKeyMD5, SSEKMSKeyId, SSEKMSEncryptionContext, BucketKeyEnabled, RequestPayer, Tagging, ObjectLockMode, ObjectLockRetainUntilDate, ObjectLockLegalHoldStatus, ExpectedBucketOwner
+2026-06-12 19:37:27 | INFO     | process_audio | File Guttera_pucherani.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-12 19:37:27 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:37:27 | INFO     | process_audio | [4/5] Processing: Numida_meleagris.wav
+2026-06-12 19:37:27 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/207acdd76ba7_Numida_meleagris.wav  (ETag: fe974334ddc53ee8)
+2026-06-12 19:37:27 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:37:28 | WARNING  | process_audio | Failed to store request log: Parameter validation failed:
+Unknown parameter in input: "Length", must be one of: ACL, Body, Bucket, CacheControl, ContentDisposition, ContentEncoding, ContentLanguage, ContentLength, ContentMD5, ContentType, ChecksumAlgorithm, ChecksumCRC32, ChecksumCRC32C, ChecksumCRC64NVME, ChecksumSHA1, ChecksumSHA256, ChecksumSHA512, ChecksumMD5, ChecksumXXHASH64, ChecksumXXHASH3, ChecksumXXHASH128, Expires, IfMatch, IfNoneMatch, GrantFullControl, GrantRead, GrantReadACP, GrantWriteACP, Key, WriteOffsetBytes, Metadata, ServerSideEncryption, StorageClass, WebsiteRedirectLocation, SSECustomerAlgorithm, SSECustomerKey, SSECustomerKeyMD5, SSEKMSKeyId, SSEKMSEncryptionContext, BucketKeyEnabled, RequestPayer, Tagging, ObjectLockMode, ObjectLockRetainUntilDate, ObjectLockLegalHoldStatus, ExpectedBucketOwner
+2026-06-12 19:37:28 | INFO     | process_audio | File Numida_meleagris.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-12 19:37:28 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:37:28 | INFO     | process_audio | [5/5] Processing: Perdicula_asiatica.wav
+2026-06-12 19:37:28 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/e08ee7df20a7_Perdicula_asiatica.wav  (ETag: 63e19811c3df5885)
+2026-06-12 19:37:28 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:37:28 | WARNING  | process_audio | Failed to store request log: Parameter validation failed:
+Unknown parameter in input: "Length", must be one of: ACL, Body, Bucket, CacheControl, ContentDisposition, ContentEncoding, ContentLanguage, ContentLength, ContentMD5, ContentType, ChecksumAlgorithm, ChecksumCRC32, ChecksumCRC32C, ChecksumCRC64NVME, ChecksumSHA1, ChecksumSHA256, ChecksumSHA512, ChecksumMD5, ChecksumXXHASH64, ChecksumXXHASH3, ChecksumXXHASH128, Expires, IfMatch, IfNoneMatch, GrantFullControl, GrantRead, GrantReadACP, GrantWriteACP, Key, WriteOffsetBytes, Metadata, ServerSideEncryption, StorageClass, WebsiteRedirectLocation, SSECustomerAlgorithm, SSECustomerKey, SSECustomerKeyMD5, SSEKMSKeyId, SSEKMSEncryptionContext, BucketKeyEnabled, RequestPayer, Tagging, ObjectLockMode, ObjectLockRetainUntilDate, ObjectLockLegalHoldStatus, ExpectedBucketOwner
+2026-06-12 19:37:28 | INFO     | process_audio | File Perdicula_asiatica.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-12 19:37:28 | INFO     | process_audio | ============================================================
+2026-06-12 19:37:28 | INFO     | process_audio | Processing complete: 5 scanned, 5 uploaded, 0 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 19:38:06 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 all
+2026-06-12 19:38:08 | INFO     | main | Pipeline finished successfully.
+2026-06-12 19:38:50 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 19:38:50 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 19:38:50 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 19:39:01 | INFO     | scrape_species | Force flag set — re-scraping species. 1000 existing documents will be upserted.
+2026-06-12 19:39:01 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 19:39:02 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 19:39:03 | INFO     | process_audio | Found 5 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 19:39:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:39:03 | INFO     | process_audio | [1/5] Processing: Acryllium_vulturinum.wav
+2026-06-12 19:39:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 19:39:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:39:03 | INFO     | process_audio | [2/5] Processing: Agelastes_niger.wav
+2026-06-12 19:39:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 19:39:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:39:03 | INFO     | process_audio | [3/5] Processing: Guttera_pucherani.wav
+2026-06-12 19:39:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 19:39:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:39:03 | INFO     | process_audio | [4/5] Processing: Numida_meleagris.wav
+2026-06-12 19:39:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 19:39:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:39:03 | INFO     | process_audio | [5/5] Processing: Perdicula_asiatica.wav
+2026-06-12 19:39:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 19:39:03 | INFO     | process_audio | ============================================================
+2026-06-12 19:39:03 | INFO     | process_audio | Processing complete: 5 scanned, 0 uploaded, 0 classified, 5 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 19:39:03 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 all
+2026-06-12 19:39:05 | INFO     | main | Pipeline finished successfully.
+2026-06-12 19:39:08 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 19:39:08 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 19:39:08 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 19:39:20 | INFO     | consume_kafka | No messages received for 30.0 s — assuming end of stream.
+2026-06-12 19:39:20 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 19:39:20 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-12 19:39:38 | INFO     | consume_kafka | No messages received for 30.0 s — assuming end of stream.
+2026-06-12 19:39:38 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 19:39:38 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-12 19:39:52 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 19:40:42 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 19:42:05 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 19:42:05 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 19:42:05 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 19:42:36 | INFO     | consume_kafka | No messages received for 30.8 s — assuming end of stream.
+2026-06-12 19:42:36 | INFO     | consume_kafka | Final offset commit successful.
+2026-06-12 19:42:36 | INFO     | consume_kafka | Kafka consumption finished: 1 consumed, 0 skipped, 0 errors.
+2026-06-12 19:48:38 | INFO     | process_audio | Found 5 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 19:48:38 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:48:38 | INFO     | process_audio | [1/5] Processing: Acryllium_vulturinum.wav
+2026-06-12 19:48:38 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/74dd2a61cefa_Acryllium_vulturinum.wav  (ETag: 88b13d1711f1b646)
+2026-06-12 19:48:38 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:48:39 | INFO     | process_audio | File Acryllium_vulturinum.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-12 19:48:39 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:48:39 | INFO     | process_audio | [2/5] Processing: Agelastes_niger.wav
+2026-06-12 19:48:39 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/35d8916842f5_Agelastes_niger.wav  (ETag: 1c5b18630dcf385e)
+2026-06-12 19:48:39 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:48:39 | INFO     | process_audio | File Agelastes_niger.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-12 19:48:39 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:48:39 | INFO     | process_audio | [3/5] Processing: Guttera_pucherani.wav
+2026-06-12 19:48:39 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/102358d62e71_Guttera_pucherani.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-12 19:48:39 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:48:40 | INFO     | process_audio | File Guttera_pucherani.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-12 19:48:40 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:48:40 | INFO     | process_audio | [4/5] Processing: Numida_meleagris.wav
+2026-06-12 19:48:40 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/0fec4d5b6285_Numida_meleagris.wav  (ETag: fe974334ddc53ee8)
+2026-06-12 19:48:40 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:48:40 | INFO     | process_audio | File Numida_meleagris.wav: 2 prediction(s) stored (of 2 returned).
+2026-06-12 19:48:40 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:48:40 | INFO     | process_audio | [5/5] Processing: Perdicula_asiatica.wav
+2026-06-12 19:48:40 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/29dbc79c289e_Perdicula_asiatica.wav  (ETag: 63e19811c3df5885)
+2026-06-12 19:48:40 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:48:41 | INFO     | process_audio | File Perdicula_asiatica.wav: 1 prediction(s) stored (of 2 returned).
+2026-06-12 19:48:41 | INFO     | process_audio | ============================================================
+2026-06-12 19:48:41 | INFO     | process_audio | Processing complete: 5 scanned, 5 uploaded, 5 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 19:53:09 | INFO     | process_audio | Found 5 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 19:53:09 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:53:09 | INFO     | process_audio | [1/5] Processing: Acryllium_vulturinum.wav
+2026-06-12 19:53:09 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 19:53:09 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:53:09 | INFO     | process_audio | [2/5] Processing: Agelastes_niger.wav
+2026-06-12 19:53:09 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 19:53:09 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:53:09 | INFO     | process_audio | [3/5] Processing: Guttera_pucherani.wav
+2026-06-12 19:53:09 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 19:53:09 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:53:09 | INFO     | process_audio | [4/5] Processing: Numida_meleagris.wav
+2026-06-12 19:53:09 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 19:53:09 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:53:09 | INFO     | process_audio | [5/5] Processing: Perdicula_asiatica.wav
+2026-06-12 19:53:09 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 19:53:09 | INFO     | process_audio | ============================================================
+2026-06-12 19:53:09 | INFO     | process_audio | Processing complete: 5 scanned, 0 uploaded, 0 classified, 5 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 19:54:11 | INFO     | process_audio | Found 1 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio\.tmp (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 19:54:11 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:54:11 | INFO     | process_audio | [1/1] Processing: Numida_meleagris.wav
+2026-06-12 19:54:11 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 19:54:11 | INFO     | process_audio | ============================================================
+2026-06-12 19:54:11 | INFO     | process_audio | Processing complete: 1 scanned, 0 uploaded, 0 classified, 1 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 19:56:16 | INFO     | scrape_species | Force flag set — re-scraping species. 1000 existing documents will be upserted.
+2026-06-12 19:56:16 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 19:56:17 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 19:57:07 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 19:57:57 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 19:58:47 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 19:59:33 | INFO     | process_audio | Found 1 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio\.tmp (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 19:59:33 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 19:59:33 | INFO     | process_audio | [1/1] Processing: Lace_Tablecloths_-_The_Mini_Vandals.mp3
+2026-06-12 19:59:33 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/d40d8ae46228_Lace_Tablecloths_-_The_Mini_Vandals.mp3  (ETag: 497f642414e73448)
+2026-06-12 19:59:33 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 19:59:34 | WARNING  | process_audio | API returned non-200 for Lace_Tablecloths_-_The_Mini_Vandals.mp3: 413
+2026-06-12 19:59:34 | INFO     | process_audio | ============================================================
+2026-06-12 19:59:34 | INFO     | process_audio | Processing complete: 1 scanned, 1 uploaded, 0 classified, 0 duplicate(s) skipped, 0 format-skipped, 1 errors.
+2026-06-12 19:59:37 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 20:00:05 | INFO     | process_audio | Found 1 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio\.tmp (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:00:05 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:00:05 | INFO     | process_audio | [1/1] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:00:05 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/e317a1148932_freesound_community-birds-chirping-75156.mp3  (ETag: 82ae0350b0a0ca57)
+2026-06-12 20:00:05 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 20:00:06 | INFO     | process_audio | File freesound_community-birds-chirping-75156.mp3: 5 prediction(s) stored (of 10 returned).
+2026-06-12 20:00:06 | INFO     | process_audio | ============================================================
+2026-06-12 20:00:06 | INFO     | process_audio | Processing complete: 1 scanned, 1 uploaded, 5 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:00:28 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 20:00:34 | INFO     | process_audio | Found 5 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:00:34 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:00:34 | INFO     | process_audio | [1/5] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:00:34 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:00:34 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:00:34 | INFO     | process_audio | [2/5] Processing: Agelastes_niger.wav
+2026-06-12 20:00:34 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:00:34 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:00:34 | INFO     | process_audio | [3/5] Processing: Guttera_pucherani.wav
+2026-06-12 20:00:34 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:00:34 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:00:34 | INFO     | process_audio | [4/5] Processing: Numida_meleagris.wav
+2026-06-12 20:00:34 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:00:34 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:00:34 | INFO     | process_audio | [5/5] Processing: Perdicula_asiatica.wav
+2026-06-12 20:00:34 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:00:34 | INFO     | process_audio | ============================================================
+2026-06-12 20:00:34 | INFO     | process_audio | Processing complete: 5 scanned, 0 uploaded, 0 classified, 5 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:00:39 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 20:00:39 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 20:00:39 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 20:01:09 | INFO     | consume_kafka | No messages received for 30.4 s — assuming end of stream.
+2026-06-12 20:01:09 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 20:01:09 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-12 20:01:18 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 20:02:08 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 20:02:35 | INFO     | process_audio | Found 1 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio\.tmp (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:02:35 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:02:35 | INFO     | process_audio | [1/1] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:02:35 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:02:35 | INFO     | process_audio | ============================================================
+2026-06-12 20:02:35 | INFO     | process_audio | Processing complete: 1 scanned, 0 uploaded, 0 classified, 1 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:02:46 | INFO     | process_audio | Found 1 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio\.tmp (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:02:46 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:02:46 | INFO     | process_audio | [1/1] Processing: Lace_Tablecloths_-_The_Mini_Vandals.mp3
+2026-06-12 20:02:46 | INFO     | process_audio | Skipping duplicate (hash already exists): 41c0893f4337
+2026-06-12 20:02:46 | INFO     | process_audio | ============================================================
+2026-06-12 20:02:46 | INFO     | process_audio | Processing complete: 1 scanned, 0 uploaded, 0 classified, 1 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:02:58 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 20:03:48 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 20:04:39 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 20:04:39 | INFO     | scrape_species | Species scraping complete: 0 inserted, 1000 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 20:08:00 | INFO     | process_audio | Found 5 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:08:00 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:00 | INFO     | process_audio | [1/5] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:08:00 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:08:00 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:00 | INFO     | process_audio | [2/5] Processing: Agelastes_niger.wav
+2026-06-12 20:08:00 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:08:00 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:00 | INFO     | process_audio | [3/5] Processing: Guttera_pucherani.wav
+2026-06-12 20:08:00 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:08:00 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:00 | INFO     | process_audio | [4/5] Processing: Numida_meleagris.wav
+2026-06-12 20:08:00 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:08:00 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:00 | INFO     | process_audio | [5/5] Processing: Perdicula_asiatica.wav
+2026-06-12 20:08:00 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:08:00 | INFO     | process_audio | ============================================================
+2026-06-12 20:08:00 | INFO     | process_audio | Processing complete: 5 scanned, 0 uploaded, 0 classified, 5 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:08:40 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:08:40 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:40 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:08:40 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:08:40 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:40 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:08:40 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:08:40 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:40 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:08:40 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:08:40 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:40 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:08:40 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:08:40 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:40 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:08:40 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:08:40 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:08:40 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:08:40 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:08:40 | INFO     | process_audio | ============================================================
+2026-06-12 20:08:40 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:15:02 | INFO     | main | Launching Snakemake: C:\Users\ninot\AppData\Local\Python\pythoncore-3.14-64\python.exe -m snakemake --snakefile C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\Snakefile --cores 1 all
+2026-06-12 20:15:04 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 20:15:04 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 20:15:54 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 20:16:44 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 20:17:35 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 20:18:25 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 20:19:15 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 20:20:05 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 20:20:56 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 20:21:46 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 20:22:36 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 20:22:47 | INFO     | scrape_species | Force flag set — re-scraping species. 920 existing documents will be upserted.
+2026-06-12 20:22:47 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 20:22:47 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 20:23:26 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 20:23:27 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 20:23:37 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 20:23:56 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 20:23:56 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 20:23:56 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 20:24:26 | INFO     | consume_kafka | No messages received for 30.4 s — assuming end of stream.
+2026-06-12 20:24:26 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 20:24:26 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-12 20:24:27 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 20:24:30 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 20:24:30 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 20:24:30 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 20:25:00 | INFO     | consume_kafka | No messages received for 30.5 s — assuming end of stream.
+2026-06-12 20:25:00 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 20:25:00 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-12 20:25:04 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 20:25:04 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 20:25:04 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 20:25:17 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 20:25:41 | INFO     | consume_kafka | No messages received for 30.5 s — assuming end of stream.
+2026-06-12 20:25:41 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 20:25:41 | INFO     | consume_kafka | Kafka consumption finished: 20 consumed, 0 skipped, 0 errors.
+2026-06-12 20:25:45 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 20:25:45 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 20:25:45 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 20:26:08 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 20:26:19 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 20:26:19 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 20:26:19 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 20:26:34 | INFO     | scrape_species | Force flag set — re-scraping species. 1000 existing documents will be upserted.
+2026-06-12 20:26:34 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 20:26:35 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 20:26:41 | INFO     | consume_kafka | No messages received for 30.7 s — assuming end of stream.
+2026-06-12 20:26:41 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 20:26:41 | INFO     | consume_kafka | Kafka consumption finished: 20 consumed, 0 skipped, 0 errors.
+2026-06-12 20:26:47 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:26:47 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:47 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:26:47 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/620715aeb5b8_Acryllium_vulturinum.wav  (ETag: 88b13d1711f1b646)
+2026-06-12 20:26:47 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 20:26:47 | INFO     | process_audio | File Acryllium_vulturinum.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-12 20:26:47 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:47 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:26:47 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/5f1c23cca744_Agelastes_niger.wav  (ETag: 1c5b18630dcf385e)
+2026-06-12 20:26:47 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 20:26:48 | INFO     | process_audio | File Agelastes_niger.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-12 20:26:48 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:48 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:26:48 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/36be8d884efc_Guttera_pucherani.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-12 20:26:48 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 20:26:48 | INFO     | process_audio | File Guttera_pucherani.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-12 20:26:48 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:48 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:26:48 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/0564585c7f0b_Numida_meleagris.wav  (ETag: fe974334ddc53ee8)
+2026-06-12 20:26:48 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 20:26:49 | INFO     | process_audio | File Numida_meleagris.wav: 2 prediction(s) stored (of 2 returned).
+2026-06-12 20:26:49 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:49 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:26:49 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/4548916c5bf5_Perdicula_asiatica.wav  (ETag: 63e19811c3df5885)
+2026-06-12 20:26:49 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 20:26:49 | INFO     | process_audio | File Perdicula_asiatica.wav: 1 prediction(s) stored (of 2 returned).
+2026-06-12 20:26:49 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:49 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:26:49 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/5e2455b92ff5_freesound_community-birds-chirping-75156.mp3  (ETag: 82ae0350b0a0ca57)
+2026-06-12 20:26:49 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 20:26:50 | INFO     | consume_kafka | No messages received for 30.5 s — assuming end of stream.
+2026-06-12 20:26:50 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 20:26:50 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-12 20:26:50 | INFO     | process_audio | File freesound_community-birds-chirping-75156.mp3: 5 prediction(s) stored (of 10 returned).
+2026-06-12 20:26:50 | INFO     | process_audio | ============================================================
+2026-06-12 20:26:50 | INFO     | process_audio | Processing complete: 6 scanned, 6 uploaded, 10 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:26:55 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:26:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:55 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:26:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:26:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:55 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:26:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:26:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:55 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:26:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:26:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:55 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:26:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:26:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:55 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:26:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:26:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:55 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:26:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:26:55 | INFO     | process_audio | ============================================================
+2026-06-12 20:26:55 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:26:58 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 20:26:59 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:26:59 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:59 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:26:59 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:26:59 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:59 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:26:59 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:26:59 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:59 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:26:59 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:26:59 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:59 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:26:59 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:26:59 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:59 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:26:59 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:26:59 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:26:59 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:26:59 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:26:59 | INFO     | process_audio | ============================================================
+2026-06-12 20:26:59 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:03 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:03 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:03 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:03 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:03 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:03 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:03 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:03 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:03 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:03 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:03 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:08 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:08 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:08 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:08 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:08 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:08 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:08 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:08 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:08 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:08 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:08 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:08 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:08 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:08 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:08 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:08 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:08 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:08 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:08 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:08 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:08 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:13 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:13 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:13 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:13 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:13 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:13 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:13 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:13 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:13 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:13 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:13 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:13 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:13 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:13 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:13 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:13 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:13 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:13 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:13 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:13 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:13 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:17 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:17 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:17 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:17 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:17 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:17 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:17 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:17 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:17 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:17 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:17 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:17 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:17 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:17 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:17 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:17 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:17 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:17 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:17 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:17 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:17 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:22 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:22 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:22 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:22 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:22 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:22 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:22 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:22 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:22 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:22 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:22 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:22 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:22 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:22 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:22 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:22 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:22 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:22 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:22 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:22 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:22 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:24 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 20:27:27 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:27 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:27 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:27 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:27 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:27 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:27 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:27 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:27 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:27 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:27 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:27 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:27 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:27 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:27 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:27 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:27 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:27 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:27 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:27 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:27 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:32 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:32 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:32 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:32 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:32 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:32 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:32 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:32 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:32 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:32 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:32 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:32 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:32 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:32 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:32 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:32 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:32 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:32 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:32 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:32 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:32 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:37 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:37 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:37 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:37 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:37 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:37 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:37 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:37 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:37 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:37 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:37 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:37 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:37 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:37 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:37 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:37 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:37 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:37 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:37 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:37 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:37 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:42 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:42 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:42 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:42 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:42 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:42 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:42 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:42 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:42 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:48 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 20:27:48 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:48 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 20:27:48 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-12 20:27:48 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:48 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 20:27:48 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-12 20:27:48 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:48 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 20:27:48 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-12 20:27:48 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:48 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 20:27:48 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-12 20:27:48 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:48 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 20:27:48 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-12 20:27:48 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 20:27:48 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 20:27:48 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-12 20:27:48 | INFO     | process_audio | ============================================================
+2026-06-12 20:27:48 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-12 20:27:48 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 20:28:15 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 20:28:38 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 20:28:53 | INFO     | scrape_species | Force flag set — re-scraping species. 1000 existing documents will be upserted.
+2026-06-12 20:28:53 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 20:28:53 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 20:29:05 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 20:29:29 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 20:29:43 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 20:29:52 | INFO     | scrape_species | Force flag set — re-scraping species. 1000 existing documents will be upserted.
+2026-06-12 20:29:52 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 20:29:52 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 20:29:55 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 20:30:19 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 20:30:33 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 20:30:42 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 20:30:45 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 20:31:09 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 20:31:10 | INFO     | scrape_species | Species scraping complete: 0 inserted, 1000 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 20:31:23 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 20:31:32 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 20:31:35 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 20:32:14 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 20:32:22 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 20:32:26 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 20:33:04 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 20:33:13 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 20:33:16 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 20:33:54 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 20:34:03 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 20:34:06 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 20:34:44 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 20:34:53 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 20:34:56 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 20:34:57 | INFO     | scrape_species | Species scraping complete: 0 inserted, 1000 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 20:35:35 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 20:35:43 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 20:36:25 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 20:36:34 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 20:37:15 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 20:37:16 | INFO     | scrape_species | Species scraping complete: 0 inserted, 1000 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 20:37:24 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 20:38:14 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 20:38:15 | INFO     | scrape_species | Species scraping complete: 0 inserted, 1000 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 21:15:54 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 21:15:54 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 21:15:55 | INFO     | scrape_species | Force flag set — re-scraping species. 2 existing documents will be upserted.
+2026-06-12 21:15:55 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-12 21:15:56 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-12 21:16:44 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 21:16:45 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-12 21:17:34 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 21:17:36 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-12 21:18:25 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 21:18:26 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-12 21:19:15 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 21:19:16 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-12 21:20:05 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 21:20:06 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-12 21:20:56 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 21:20:57 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-12 21:21:46 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 21:21:47 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-12 21:22:36 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 21:22:37 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-12 21:23:26 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 21:23:27 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-12 21:24:17 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 21:24:17 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 21:24:18 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-12 21:24:18 | INFO     | scrape_species | Species scraping complete: 0 inserted, 1000 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-12 21:24:39 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 21:24:39 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 21:24:39 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 21:25:09 | INFO     | consume_kafka | No messages received for 30.5 s — assuming end of stream.
+2026-06-12 21:25:09 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 21:25:09 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-12 21:25:59 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-12 21:25:59 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-12 21:25:59 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-12 21:26:30 | INFO     | consume_kafka | No messages received for 30.5 s — assuming end of stream.
+2026-06-12 21:26:30 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-12 21:26:30 | INFO     | consume_kafka | Kafka consumption finished: 40 consumed, 0 skipped, 0 errors.
+2026-06-12 21:26:30 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-12 21:26:30 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 21:26:30 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-12 21:26:30 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/b252494b32a9_Acryllium_vulturinum.wav  (ETag: 88b13d1711f1b646)
+2026-06-12 21:26:30 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 21:26:31 | INFO     | process_audio | File Acryllium_vulturinum.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-12 21:26:31 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 21:26:31 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-12 21:26:31 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/f2093809e215_Agelastes_niger.wav  (ETag: 1c5b18630dcf385e)
+2026-06-12 21:26:31 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 21:26:31 | INFO     | process_audio | File Agelastes_niger.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-12 21:26:31 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 21:26:31 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-12 21:26:31 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/6956586b85fa_Guttera_pucherani.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-12 21:26:31 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 21:26:32 | INFO     | process_audio | File Guttera_pucherani.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-12 21:26:32 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 21:26:32 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-12 21:26:32 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/cc942448615b_Numida_meleagris.wav  (ETag: fe974334ddc53ee8)
+2026-06-12 21:26:32 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 21:26:32 | INFO     | process_audio | File Numida_meleagris.wav: 2 prediction(s) stored (of 2 returned).
+2026-06-12 21:26:32 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 21:26:32 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-12 21:26:32 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/f84e72880c14_Perdicula_asiatica.wav  (ETag: 63e19811c3df5885)
+2026-06-12 21:26:32 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 21:26:33 | INFO     | process_audio | File Perdicula_asiatica.wav: 1 prediction(s) stored (of 2 returned).
+2026-06-12 21:26:33 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-12 21:26:33 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-12 21:26:33 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/e8cc6ace9fdb_freesound_community-birds-chirping-75156.mp3  (ETag: 82ae0350b0a0ca57)
+2026-06-12 21:26:33 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-12 21:26:34 | INFO     | process_audio | File freesound_community-birds-chirping-75156.mp3: 5 prediction(s) stored (of 10 returned).
+2026-06-12 21:26:34 | INFO     | process_audio | ============================================================
+2026-06-12 21:26:34 | INFO     | process_audio | Processing complete: 6 scanned, 6 uploaded, 10 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-13 00:09:29 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 00:09:30 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 00:09:30 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 00:09:30 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 00:09:30 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 00:09:30 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 00:09:31 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 00:09:31 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 00:09:31 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 00:09:31 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 00:09:31 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 00:09:31 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 00:09:31 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 00:09:40 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 00:09:40 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 00:09:40 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 00:10:00 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 00:10:00 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 00:10:00 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 00:10:25 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 00:10:25 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 00:10:25 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 00:10:31 | INFO     | consume_kafka | No messages received for 30.5 s — assuming end of stream.
+2026-06-13 00:10:31 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 00:10:31 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 00:10:42 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-13 00:10:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 00:10:42 | INFO     | process_audio | [1/6] Processing: Acryllium_vulturinum.wav
+2026-06-13 00:10:42 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/3aeadfcf5738_Acryllium_vulturinum.wav  (ETag: 88b13d1711f1b646)
+2026-06-13 00:10:42 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 00:10:42 | INFO     | process_audio | File Acryllium_vulturinum.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-13 00:10:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 00:10:42 | INFO     | process_audio | [2/6] Processing: Agelastes_niger.wav
+2026-06-13 00:10:42 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/08f53ccfc0aa_Agelastes_niger.wav  (ETag: 1c5b18630dcf385e)
+2026-06-13 00:10:42 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 00:10:43 | INFO     | process_audio | File Agelastes_niger.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 00:10:43 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 00:10:43 | INFO     | process_audio | [3/6] Processing: Guttera_pucherani.wav
+2026-06-13 00:10:43 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/b2c238790d90_Guttera_pucherani.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-13 00:10:43 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 00:10:43 | INFO     | process_audio | File Guttera_pucherani.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 00:10:43 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 00:10:43 | INFO     | process_audio | [4/6] Processing: Numida_meleagris.wav
+2026-06-13 00:10:43 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/419157bc810f_Numida_meleagris.wav  (ETag: fe974334ddc53ee8)
+2026-06-13 00:10:43 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 00:10:44 | INFO     | process_audio | File Numida_meleagris.wav: 2 prediction(s) stored (of 2 returned).
+2026-06-13 00:10:44 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 00:10:44 | INFO     | process_audio | [5/6] Processing: Perdicula_asiatica.wav
+2026-06-13 00:10:44 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/7b90936e8e09_Perdicula_asiatica.wav  (ETag: 63e19811c3df5885)
+2026-06-13 00:10:44 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 00:10:44 | INFO     | process_audio | File Perdicula_asiatica.wav: 1 prediction(s) stored (of 2 returned).
+2026-06-13 00:10:44 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 00:10:44 | INFO     | process_audio | [6/6] Processing: freesound_community-birds-chirping-75156.mp3
+2026-06-13 00:10:44 | INFO     | process_audio | Uploaded → bird-audio/2026-06-12/fed3b63b820e_freesound_community-birds-chirping-75156.mp3  (ETag: 82ae0350b0a0ca57)
+2026-06-13 00:10:44 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 00:10:45 | INFO     | process_audio | File freesound_community-birds-chirping-75156.mp3: 5 prediction(s) stored (of 10 returned).
+2026-06-13 00:10:45 | INFO     | process_audio | ============================================================
+2026-06-13 00:10:45 | INFO     | process_audio | Processing complete: 6 scanned, 6 uploaded, 10 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-13 00:10:52 | INFO     | consume_kafka | No messages received for 30.5 s — assuming end of stream.
+2026-06-13 00:10:52 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 00:10:52 | INFO     | consume_kafka | Kafka consumption finished: 80 consumed, 0 skipped, 0 errors.
+2026-06-13 00:10:56 | INFO     | consume_kafka | No messages received for 30.4 s — assuming end of stream.
+2026-06-13 00:10:56 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 00:10:56 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 00:11:52 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 00:11:53 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 00:11:53 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 00:11:53 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 00:11:53 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 00:11:54 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 00:11:54 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 00:11:54 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 00:11:54 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 00:11:54 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 00:11:54 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 00:11:54 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 00:11:54 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 00:13:03 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 00:13:03 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 00:13:03 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 00:13:04 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 17:17:57 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 17:17:57 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 17:17:57 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 17:17:57 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 17:17:58 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 17:17:58 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 17:17:58 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 17:17:58 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 17:17:58 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 17:17:58 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 17:17:58 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 17:17:58 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 17:17:58 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 17:18:05 | INFO     | scrape_species | Collection 'bird_species' already contains 1000 documents. Skipping (use --force to re-scrape).
+2026-06-13 17:18:06 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:18:06 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:18:06 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:18:36 | INFO     | consume_kafka | No messages received for 30.8 s — assuming end of stream.
+2026-06-13 17:18:36 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:18:37 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 17:20:09 | INFO     | scrape_species | Collection 'bird_species' already contains 1000 documents. Skipping (use --force to re-scrape).
+2026-06-13 17:20:11 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:20:11 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:20:11 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:20:41 | INFO     | consume_kafka | No messages received for 30.7 s — assuming end of stream.
+2026-06-13 17:20:41 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:20:41 | INFO     | consume_kafka | Kafka consumption finished: 20 consumed, 0 skipped, 0 errors.
+2026-06-13 17:21:47 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 17:21:48 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 17:21:48 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 17:21:48 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 17:21:48 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 17:21:48 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 17:21:48 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 17:21:48 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 17:21:48 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 17:21:48 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 17:21:49 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 17:21:49 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 17:21:49 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 17:22:01 | INFO     | scrape_species | Collection 'bird_species' already contains 1000 documents. Skipping (use --force to re-scrape).
+2026-06-13 17:22:02 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:22:02 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:22:02 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:22:08 | INFO     | scrape_species | Collection 'bird_species' already contains 1000 documents. Skipping (use --force to re-scrape).
+2026-06-13 17:22:09 | WARNING  | process_audio | No latitude/longitude provided — audio files will be stored without a location. Use --lat/--lng or set defaults in config.
+2026-06-13 17:22:09 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-13 17:22:09 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:09 | INFO     | process_audio | [1/6] Processing: test1.wav
+2026-06-13 17:22:09 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/6f4ae6f8d829_test1.wav  (ETag: 88b13d1711f1b646)
+2026-06-13 17:22:09 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:22:10 | INFO     | process_audio | File test1.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-13 17:22:10 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:10 | INFO     | process_audio | [2/6] Processing: test2.wav
+2026-06-13 17:22:10 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/912f332c420b_test2.wav  (ETag: 1c5b18630dcf385e)
+2026-06-13 17:22:10 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:22:10 | INFO     | process_audio | File test2.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:22:10 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:10 | INFO     | process_audio | [3/6] Processing: test3.mp3
+2026-06-13 17:22:11 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/5c5e9e916cd8_test3.mp3  (ETag: 82ae0350b0a0ca57)
+2026-06-13 17:22:11 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:22:11 | INFO     | process_audio | File test3.mp3: 5 prediction(s) stored (of 10 returned).
+2026-06-13 17:22:11 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:11 | INFO     | process_audio | [4/6] Processing: test4.wav
+2026-06-13 17:22:11 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/8957b29b2339_test4.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-13 17:22:11 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:22:12 | INFO     | process_audio | File test4.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:22:12 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:12 | INFO     | process_audio | [5/6] Processing: test5.wav
+2026-06-13 17:22:12 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/bd1ded4b9f70_test5.wav  (ETag: fe974334ddc53ee8)
+2026-06-13 17:22:12 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:22:12 | INFO     | process_audio | File test5.wav: 2 prediction(s) stored (of 2 returned).
+2026-06-13 17:22:12 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:12 | INFO     | process_audio | [6/6] Processing: test6.wav
+2026-06-13 17:22:12 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/0b782b5c3052_test6.wav  (ETag: 63e19811c3df5885)
+2026-06-13 17:22:12 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:22:13 | INFO     | process_audio | File test6.wav: 1 prediction(s) stored (of 2 returned).
+2026-06-13 17:22:13 | INFO     | process_audio | ============================================================
+2026-06-13 17:22:13 | INFO     | process_audio | Processing complete: 6 scanned, 6 uploaded, 10 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-13 17:22:27 | INFO     | scrape_species | Collection 'bird_species' already contains 1000 documents. Skipping (use --force to re-scrape).
+2026-06-13 17:22:28 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:22:28 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:22:28 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:22:33 | INFO     | consume_kafka | No messages received for 30.6 s — assuming end of stream.
+2026-06-13 17:22:33 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:22:33 | INFO     | consume_kafka | Kafka consumption finished: 20 consumed, 0 skipped, 0 errors.
+2026-06-13 17:22:41 | INFO     | scrape_species | Collection 'bird_species' already contains 1000 documents. Skipping (use --force to re-scrape).
+2026-06-13 17:22:42 | WARNING  | process_audio | No latitude/longitude provided — audio files will be stored without a location. Use --lat/--lng or set defaults in config.
+2026-06-13 17:22:42 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-13 17:22:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:42 | INFO     | process_audio | [1/6] Processing: test1.wav
+2026-06-13 17:22:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-13 17:22:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:42 | INFO     | process_audio | [2/6] Processing: test2.wav
+2026-06-13 17:22:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-13 17:22:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:42 | INFO     | process_audio | [3/6] Processing: test3.mp3
+2026-06-13 17:22:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-13 17:22:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:42 | INFO     | process_audio | [4/6] Processing: test4.wav
+2026-06-13 17:22:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-13 17:22:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:42 | INFO     | process_audio | [5/6] Processing: test5.wav
+2026-06-13 17:22:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-13 17:22:42 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:42 | INFO     | process_audio | [6/6] Processing: test6.wav
+2026-06-13 17:22:42 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-13 17:22:42 | INFO     | process_audio | ============================================================
+2026-06-13 17:22:42 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-13 17:22:43 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:22:43 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:22:43 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:22:53 | INFO     | scrape_species | Collection 'bird_species' already contains 1000 documents. Skipping (use --force to re-scrape).
+2026-06-13 17:22:54 | WARNING  | process_audio | No latitude/longitude provided — audio files will be stored without a location. Use --lat/--lng or set defaults in config.
+2026-06-13 17:22:55 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-13 17:22:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:55 | INFO     | process_audio | [1/6] Processing: test1.wav
+2026-06-13 17:22:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 1050f1e4e226
+2026-06-13 17:22:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:55 | INFO     | process_audio | [2/6] Processing: test2.wav
+2026-06-13 17:22:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 8e444c3fe858
+2026-06-13 17:22:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:55 | INFO     | process_audio | [3/6] Processing: test3.mp3
+2026-06-13 17:22:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 22b4e5ea08d3
+2026-06-13 17:22:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:55 | INFO     | process_audio | [4/6] Processing: test4.wav
+2026-06-13 17:22:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 765a87b503df
+2026-06-13 17:22:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:55 | INFO     | process_audio | [5/6] Processing: test5.wav
+2026-06-13 17:22:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 109133d13def
+2026-06-13 17:22:55 | INFO     | process_audio | ────────────────────────────────────────────────────────────
+2026-06-13 17:22:55 | INFO     | process_audio | [6/6] Processing: test6.wav
+2026-06-13 17:22:55 | INFO     | process_audio | Skipping duplicate (hash already exists): 053823da7f40
+2026-06-13 17:22:55 | INFO     | process_audio | ============================================================
+2026-06-13 17:22:55 | INFO     | process_audio | Processing complete: 6 scanned, 0 uploaded, 0 classified, 6 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-13 17:22:56 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:22:56 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:22:56 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:22:59 | INFO     | consume_kafka | No messages received for 30.7 s — assuming end of stream.
+2026-06-13 17:22:59 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:22:59 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 17:23:14 | INFO     | consume_kafka | No messages received for 30.7 s — assuming end of stream.
+2026-06-13 17:23:14 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:23:14 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 17:23:26 | INFO     | consume_kafka | No messages received for 30.7 s — assuming end of stream.
+2026-06-13 17:23:26 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:23:26 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 17:26:29 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 17:26:29 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 17:26:29 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 17:26:29 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 17:26:30 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 17:26:30 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 17:26:30 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 17:26:30 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 17:26:30 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 17:26:30 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 17:26:30 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 17:26:30 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 17:26:30 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 17:26:31 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:26:31 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:26:31 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:26:59 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:26:59 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:26:59 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:27:04 | WARNING  | process_audio | No latitude/longitude provided — audio files will be stored without a location. Use --lat/--lng or set defaults in config.
+2026-06-13 17:27:04 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-13 17:27:04 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:27:04 | INFO     | process_audio | [1/6] Processing: test1.wav
+2026-06-13 17:27:04 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/cccd266a3836_test1.wav  (ETag: 88b13d1711f1b646)
+2026-06-13 17:27:04 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:27:05 | INFO     | process_audio | File test1.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-13 17:27:05 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:27:05 | INFO     | process_audio | [2/6] Processing: test2.wav
+2026-06-13 17:27:05 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/86c69fec35c1_test2.wav  (ETag: 1c5b18630dcf385e)
+2026-06-13 17:27:05 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:27:05 | INFO     | process_audio | File test2.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:27:05 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:27:05 | INFO     | process_audio | [3/6] Processing: test3.mp3
+2026-06-13 17:27:05 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/dc652f73ad16_test3.mp3  (ETag: 82ae0350b0a0ca57)
+2026-06-13 17:27:05 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:27:06 | INFO     | process_audio | File test3.mp3: 5 prediction(s) stored (of 10 returned).
+2026-06-13 17:27:06 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:27:06 | INFO     | process_audio | [4/6] Processing: test4.wav
+2026-06-13 17:27:06 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/d184a91717bf_test4.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-13 17:27:06 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:27:06 | INFO     | process_audio | File test4.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:27:06 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:27:06 | INFO     | process_audio | [5/6] Processing: test5.wav
+2026-06-13 17:27:06 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/9a085cf447c8_test5.wav  (ETag: fe974334ddc53ee8)
+2026-06-13 17:27:06 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:27:07 | INFO     | process_audio | File test5.wav: 2 prediction(s) stored (of 2 returned).
+2026-06-13 17:27:07 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:27:07 | INFO     | process_audio | [6/6] Processing: test6.wav
+2026-06-13 17:27:07 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/8612f18ba30a_test6.wav  (ETag: 63e19811c3df5885)
+2026-06-13 17:27:07 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:27:08 | INFO     | process_audio | File test6.wav: 1 prediction(s) stored (of 2 returned).
+2026-06-13 17:27:08 | INFO     | process_audio | ============================================================
+2026-06-13 17:27:08 | INFO     | process_audio | Processing complete: 6 scanned, 6 uploaded, 10 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-13 17:27:25 | INFO     | consume_kafka | No messages received for 30.8 s — assuming end of stream.
+2026-06-13 17:27:25 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:27:25 | INFO     | consume_kafka | Kafka consumption finished: 40 consumed, 0 skipped, 0 errors.
+2026-06-13 17:27:29 | INFO     | consume_kafka | No messages received for 30.7 s — assuming end of stream.
+2026-06-13 17:27:29 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:27:29 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 17:27:31 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:27:31 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:27:31 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:27:47 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:27:47 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:27:47 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:27:55 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:27:55 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:27:55 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:28:00 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:28:00 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:28:00 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:28:02 | INFO     | consume_kafka | No messages received for 30.7 s — assuming end of stream.
+2026-06-13 17:28:02 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:28:02 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 17:28:18 | INFO     | consume_kafka | No messages received for 30.8 s — assuming end of stream.
+2026-06-13 17:28:18 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:28:18 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 17:28:26 | INFO     | consume_kafka | No messages received for 30.9 s — assuming end of stream.
+2026-06-13 17:28:26 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:28:26 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 17:28:31 | INFO     | consume_kafka | No messages received for 30.7 s — assuming end of stream.
+2026-06-13 17:28:31 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:28:31 | INFO     | consume_kafka | Kafka consumption finished: 0 consumed, 0 skipped, 0 errors.
+2026-06-13 17:41:21 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 17:41:22 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 17:41:22 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 17:41:23 | WARNING  | process_audio | No latitude/longitude provided — audio files will be stored without a location. Use --lat/--lng or set defaults in config.
+2026-06-13 17:41:23 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-13 17:41:23 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:41:23 | INFO     | process_audio | [1/6] Processing: test1.wav
+2026-06-13 17:41:23 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/02575729be64_test1.wav  (ETag: 88b13d1711f1b646)
+2026-06-13 17:41:23 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:41:24 | INFO     | process_audio | File test1.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-13 17:41:24 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:41:24 | INFO     | process_audio | [2/6] Processing: test2.wav
+2026-06-13 17:41:24 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/297885ea18da_test2.wav  (ETag: 1c5b18630dcf385e)
+2026-06-13 17:41:24 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:41:24 | INFO     | process_audio | File test2.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:41:24 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:41:24 | INFO     | process_audio | [3/6] Processing: test3.mp3
+2026-06-13 17:41:24 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/a47d8578ee44_test3.mp3  (ETag: 82ae0350b0a0ca57)
+2026-06-13 17:41:24 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:41:25 | INFO     | process_audio | File test3.mp3: 5 prediction(s) stored (of 10 returned).
+2026-06-13 17:41:25 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:41:25 | INFO     | process_audio | [4/6] Processing: test4.wav
+2026-06-13 17:41:25 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/1ac4267f9906_test4.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-13 17:41:25 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:41:26 | INFO     | process_audio | File test4.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:41:26 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:41:26 | INFO     | process_audio | [5/6] Processing: test5.wav
+2026-06-13 17:41:26 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/c628d33cc753_test5.wav  (ETag: fe974334ddc53ee8)
+2026-06-13 17:41:26 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:41:26 | INFO     | process_audio | File test5.wav: 2 prediction(s) stored (of 2 returned).
+2026-06-13 17:41:26 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:41:26 | INFO     | process_audio | [6/6] Processing: test6.wav
+2026-06-13 17:41:26 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/1dcc31b9a782_test6.wav  (ETag: 63e19811c3df5885)
+2026-06-13 17:41:26 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:41:27 | INFO     | process_audio | File test6.wav: 1 prediction(s) stored (of 2 returned).
+2026-06-13 17:41:27 | INFO     | process_audio | ============================================================
+2026-06-13 17:41:27 | INFO     | process_audio | Processing complete: 6 scanned, 6 uploaded, 10 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-13 17:43:33 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 17:43:34 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 17:43:34 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 17:43:34 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 17:43:34 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 17:43:34 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 17:43:34 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 17:43:34 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 17:43:35 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 17:43:35 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 17:43:35 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 17:43:35 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 17:43:35 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 17:45:09 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 17:45:10 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 17:45:10 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 17:45:10 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 17:45:10 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 17:45:10 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 17:45:10 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 17:45:10 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 17:45:10 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 17:45:11 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 17:45:11 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 17:45:11 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 17:45:11 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 17:45:32 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:45:32 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:45:32 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:46:03 | INFO     | consume_kafka | No messages received for 30.8 s — assuming end of stream.
+2026-06-13 17:46:03 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:46:03 | INFO     | consume_kafka | Kafka consumption finished: 160 consumed, 0 skipped, 0 errors.
+2026-06-13 17:54:01 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 17:54:03 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 17:54:03 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 17:54:03 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 17:54:03 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 17:54:04 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 17:54:04 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 17:54:04 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 17:54:04 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 17:54:04 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 17:54:04 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 17:54:04 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 17:54:04 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 17:54:30 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:54:31 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:54:31 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:54:41 | WARNING  | process_audio | No latitude/longitude provided — audio files will be stored without a location. Use --lat/--lng or set defaults in config.
+2026-06-13 17:54:42 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-13 17:54:42 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:54:42 | INFO     | process_audio | [1/6] Processing: test1.wav
+2026-06-13 17:54:42 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/69ef9548f14c_test1.wav  (ETag: 88b13d1711f1b646)
+2026-06-13 17:54:42 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:54:43 | INFO     | process_audio | File test1.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-13 17:54:43 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:54:43 | INFO     | process_audio | [2/6] Processing: test2.wav
+2026-06-13 17:54:43 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/9cbe2582a828_test2.wav  (ETag: 1c5b18630dcf385e)
+2026-06-13 17:54:43 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:54:43 | INFO     | process_audio | File test2.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:54:43 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:54:43 | INFO     | process_audio | [3/6] Processing: test3.mp3
+2026-06-13 17:54:43 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/21a796737d6c_test3.mp3  (ETag: 82ae0350b0a0ca57)
+2026-06-13 17:54:43 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:54:45 | INFO     | process_audio | File test3.mp3: 5 prediction(s) stored (of 10 returned).
+2026-06-13 17:54:45 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:54:45 | INFO     | process_audio | [4/6] Processing: test4.wav
+2026-06-13 17:54:45 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/4563e38d1601_test4.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-13 17:54:45 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:54:45 | INFO     | process_audio | File test4.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:54:45 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:54:45 | INFO     | process_audio | [5/6] Processing: test5.wav
+2026-06-13 17:54:45 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/ab169b0fc969_test5.wav  (ETag: fe974334ddc53ee8)
+2026-06-13 17:54:45 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:54:46 | INFO     | process_audio | File test5.wav: 2 prediction(s) stored (of 2 returned).
+2026-06-13 17:54:46 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:54:46 | INFO     | process_audio | [6/6] Processing: test6.wav
+2026-06-13 17:54:46 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/85806c821215_test6.wav  (ETag: 63e19811c3df5885)
+2026-06-13 17:54:46 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:54:47 | INFO     | process_audio | File test6.wav: 1 prediction(s) stored (of 2 returned).
+2026-06-13 17:54:47 | INFO     | process_audio | ============================================================
+2026-06-13 17:54:47 | INFO     | process_audio | Processing complete: 6 scanned, 6 uploaded, 10 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-13 17:55:02 | INFO     | consume_kafka | No messages received for 30.8 s — assuming end of stream.
+2026-06-13 17:55:02 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:55:02 | INFO     | consume_kafka | Kafka consumption finished: 20 consumed, 0 skipped, 0 errors.
+2026-06-13 17:58:30 | INFO     | scrape_species | Collection 'bird_species' already contains 1000 documents. Skipping (use --force to re-scrape).
+2026-06-13 17:58:45 | INFO     | scrape_species | Fetching species data from https://aves.regoch.net/aves.json ...
+2026-06-13 17:58:46 | INFO     | scrape_species | Retrieved 1000 species records.
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 100/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 200/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 300/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 400/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 500/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 600/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 700/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 800/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 900/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species |   … processed 1000/1000 species …
+2026-06-13 17:58:47 | INFO     | scrape_species | Species scraping complete: 1000 inserted, 0 updated, 0 skipped (no ID), 1000 total processed.
+2026-06-13 17:58:48 | WARNING  | process_audio | No latitude/longitude provided — audio files will be stored without a location. Use --lat/--lng or set defaults in config.
+2026-06-13 17:58:49 | INFO     | process_audio | Found 6 audio file(s) in C:\Users\ninot\Documents\GitHub\UNI-Accessing-data-from-program-code\ORM\Dionis\data\audio (supported: .flac, .m4a, .mp3, .ogg, .wav).
+2026-06-13 17:58:49 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:58:49 | INFO     | process_audio | [1/6] Processing: test1.wav
+2026-06-13 17:58:49 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/d54144919939_test1.wav  (ETag: 88b13d1711f1b646)
+2026-06-13 17:58:49 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:58:50 | INFO     | process_audio | File test1.wav: 0 prediction(s) stored (of 0 returned).
+2026-06-13 17:58:50 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:58:50 | INFO     | process_audio | [2/6] Processing: test2.wav
+2026-06-13 17:58:50 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/12003c7f3845_test2.wav  (ETag: 1c5b18630dcf385e)
+2026-06-13 17:58:50 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:58:51 | INFO     | process_audio | File test2.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:58:51 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:58:51 | INFO     | process_audio | [3/6] Processing: test3.mp3
+2026-06-13 17:58:51 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/38d779d587ca_test3.mp3  (ETag: 82ae0350b0a0ca57)
+2026-06-13 17:58:51 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:58:52 | INFO     | process_audio | File test3.mp3: 5 prediction(s) stored (of 10 returned).
+2026-06-13 17:58:52 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:58:52 | INFO     | process_audio | [4/6] Processing: test4.wav
+2026-06-13 17:58:52 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/17aefeaaf96f_test4.wav  (ETag: 1f5c8c673bb8095a)
+2026-06-13 17:58:52 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:58:53 | INFO     | process_audio | File test4.wav: 1 prediction(s) stored (of 1 returned).
+2026-06-13 17:58:53 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:58:53 | INFO     | process_audio | [5/6] Processing: test5.wav
+2026-06-13 17:58:53 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/e9bd2ef0388d_test5.wav  (ETag: fe974334ddc53ee8)
+2026-06-13 17:58:53 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:58:54 | INFO     | process_audio | File test5.wav: 2 prediction(s) stored (of 2 returned).
+2026-06-13 17:58:54 | INFO     | process_audio | ------------------------------------------------------------
+2026-06-13 17:58:54 | INFO     | process_audio | [6/6] Processing: test6.wav
+2026-06-13 17:58:54 | INFO     | process_audio | Uploaded → bird-audio/2026-06-13/a132a51a77de_test6.wav  (ETag: 63e19811c3df5885)
+2026-06-13 17:58:54 | INFO     | process_audio | Sending to classifier: https://aves.regoch.net/api/classify
+2026-06-13 17:58:54 | INFO     | process_audio | File test6.wav: 1 prediction(s) stored (of 2 returned).
+2026-06-13 17:58:54 | INFO     | process_audio | ============================================================
+2026-06-13 17:58:54 | INFO     | process_audio | Processing complete: 6 scanned, 6 uploaded, 10 classified, 0 duplicate(s) skipped, 0 format-skipped, 0 errors.
+2026-06-13 17:59:22 | INFO     | consume_kafka | Connecting to Kafka broker(s): localhost:9092
+2026-06-13 17:59:22 | INFO     | consume_kafka | Subscribed to topic 'bird-observations' (group 'dionis-consumer', offset reset: earliest).
+2026-06-13 17:59:22 | INFO     | consume_kafka | Polling for messages (timeout after 30.0 s of inactivity) …
+2026-06-13 17:59:52 | INFO     | consume_kafka | No messages received for 30.0 s — assuming end of stream.
+2026-06-13 17:59:52 | ERROR    | consume_kafka | Final commit failed: KafkaError{code=_NO_OFFSET,val=-168,str="Commit failed: Local: No offset stored"}
+2026-06-13 17:59:52 | INFO     | consume_kafka | Kafka consumption finished: 20 consumed, 0 skipped, 0 errors.

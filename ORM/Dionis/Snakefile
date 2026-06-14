@@ -1,0 +1,79 @@
+# ─────────────────────────────────────────────────────────────
+#  Dionis — Bird Sightings Data Pipeline  |  Snakemake
+# ─────────────────────────────────────────────────────────────
+#  Orchestrates the 5-step pipeline:
+#    1. scrape_species        ->  bird_species in MongoDB
+#    2. publish_observations  ->  test messages to Kafka topic
+#    3. consume_kafka         ->  observations in MongoDB
+#    4. process_audio         ->  MinIO uploads + classifications in MongoDB
+#    5. generate_report       ->  CSV statistics report
+# ─────────────────────────────────────────────────────────────
+
+configfile: "config.yaml"
+
+FILTER = config.get("filter", "")
+
+rule scrape_species:
+    """Scrape bird species data into MongoDB."""
+    output:
+        flag = "output/.scrape_done",
+    log:
+        "logs/scrape_species.log",
+    shell:
+        "python scripts/scrape_species.py --config config.yaml"
+
+rule publish_observations:
+    """Publish random test bird observations to the Kafka topic."""
+    input:
+        rules.scrape_species.output.flag,
+    output:
+        flag = "output/.publish_done",
+    log:
+        "logs/publish_observations.log",
+    shell:
+        "python scripts/publish_observations.py --count 20"
+
+rule consume_kafka:
+    """Consume bird-observation messages from Kafka to MongoDB."""
+    input:
+        rules.publish_observations.output.flag,
+    output:
+        flag = "output/.kafka_done",
+    log:
+        "logs/consume_kafka.log",
+    shell:
+        "python scripts/consume_kafka.py --config config.yaml"
+
+rule process_audio:
+    """Upload audio files to MinIO, classify, store results in MongoDB."""
+    input:
+        rules.scrape_species.output.flag,
+    output:
+        flag = "output/.audio_done",
+    log:
+        "logs/process_audio.log",
+    shell:
+        "python scripts/process_audio.py --config config.yaml"
+
+rule generate_report:
+    """Generate CSV statistics report with optional fuzzy filter."""
+    input:
+        rules.scrape_species.output.flag,
+        rules.process_audio.output.flag,
+        # NOTE: consume_kafka is NOT a hard dependency — the report
+        #       script gracefully handles missing observation data.
+    output:
+        csv = config["output"]["csv_path"],
+    log:
+        "logs/generate_report.log",
+    params:
+        filter_arg = '--filter "' + FILTER + '"' if FILTER else "",
+    shell:
+        "python scripts/generate_report.py --config config.yaml {params.filter_arg}"
+
+rule all:
+    """Default target: the final CSV report."""
+    input:
+        rules.generate_report.output.csv,
+    message:
+        "Dionis pipeline complete."
